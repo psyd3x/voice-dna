@@ -1,0 +1,32 @@
+{
+  "_comment": "Copy to voice-dna.config.json and edit. CLI flags override these values.",
+  "name": "Your Name",
+  "archive_path": "./facebook-export",
+  "archive_pattern": "facebook-*",
+  "output_dir": "./output",
+  "min_post_length": 20,
+  "include_comments": true,
+  "polish": false,
+  "topics": {
+    "tech/ai": ["ai", "agent", "code", "api", "claude", "gpt", "llm", "python"],
+    "fitness/health": ["gym", "workout", "weight", "running", "diet", "protein"],
+    "career/work": ["job", "career", "work", "team", "manager", "interview"],
+    "personal/life": ["family", "friend", "birthday", "holiday", "travel"]
+  },
+  "ai_slop_phrases": [
+    "excited to share",
+    "thrilled to announce",
+    "game-changer",
+    "deep dive",
+    "leverage synergies",
+    "in today's fast-paced",
+    "cutting-edge",
+    "thought leader",
+    "paradigm shift",
+    "move the needle",
+    "circle back",
+    "low-hanging fruit",
+    "synergy",
+    "holistic approach"
+  ]
+}

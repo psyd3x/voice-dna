@@ -1,0 +1,32 @@
+# Output (regenerated on every run; contains personal data)
+output/*
+!output/.gitkeep
+
+# User's actual config (the example.json is committed)
+voice-dna.config.json
+
+# Facebook archive (never commit personal data)
+facebook-export/
+*.zip
+
+# Maister task tracking (project-internal)
+.maister/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
